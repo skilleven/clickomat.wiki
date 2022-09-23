@@ -1,5 +1,14 @@
 # Clickomat Documentation
 
+Clickomat is a Python-Script for automating click sequences, text entries and more.
+
+The purpose of Clickomat is to map the sometimes relatively long python commands from pyautogui by Al Sweigart with short,
+single-line commands that are processed in a simple text list.
+
+Originally intended for software testing, there are of course numerous other use cases. For example, an interesting use case is to replace the Stream Deck's very limited click automation.
+
+---
+
 ## Commands
 
 ### switch
@@ -9,6 +18,10 @@ The switch command executes the key combination Alt-Tab (Windows) or Command-Tab
 
 ### click
 Performs a click where the mouse cursor is currently located.
+
+```
+click
+```
 
 Additional parameters can be passed here. The exclamation mark (!) stands for a forced click. This means that the script will be aborted if the click target could not be found.
 
