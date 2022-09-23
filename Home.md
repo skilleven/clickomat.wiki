@@ -1,0 +1,3 @@
+# Clickomat Documentation
+
+soon...
