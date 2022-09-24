@@ -1,5 +1,3 @@
-# Todo
-
 ## switch
 
 The class should be able to receive the parameter switch=0.
