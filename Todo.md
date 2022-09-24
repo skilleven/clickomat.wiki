@@ -16,3 +16,9 @@ This example would stop the execution of the current script and starts itself fr
 Of course any other python file can be given as parameter here.
 
 ---
+
+## methods
+
+Move all commands into methods. At presend the class is pretty mixed. Some commands are processed via methods, others arelocated directly in the loop.
+
+--- 
