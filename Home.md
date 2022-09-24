@@ -27,7 +27,7 @@ Additional parameters can be passed here. The exclamation mark (!) stands for a 
 
 The forced click only makes sense if at least one image (screenshot snippet) is passed as a parameter.
 
-The image parameter is passed with a hyphen followed by the image name without spaces.
+The image parameter is passed with a hyphen followed by the image name without spaces. Images have to be in png format.
 
 ```
 click -image

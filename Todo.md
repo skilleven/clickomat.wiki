@@ -1,3 +1,6 @@
+Any ideas are very welcome. Do not hesitate to contact me.
+
+
 ## switch
 
 The class should be able to receive the parameter switch=0.
