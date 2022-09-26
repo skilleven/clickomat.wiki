@@ -1,0 +1,1 @@
+[<img src="https://badge.fury.io/py/clickomat.svg" width="200">](https://badge.fury.io/py/clickomat)
