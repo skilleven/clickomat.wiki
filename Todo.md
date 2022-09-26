@@ -20,12 +20,6 @@ Of course any other python file can be given as parameter here.
 
 ---
 
-## methods
-
-Move all commands into methods. At presend the class is pretty mixed. Some commands are processed via methods, others are located directly in the loop.
-
----
-
 ## Stream Deck
 
 Figure out how scripts could be started althoug they are in a virtual environment. Currently scripts can only be started by Stream Deck when all dependencies are installed on system level...
