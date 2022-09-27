@@ -8,6 +8,18 @@ single-line commands that are processed in a simple text list.
 Originally intended for software testing, there are of course numerous other use cases. For example, an interesting use case is to replace the Stream Deck's very limited click automation.
 
 ---
+## Sections `introduced v0.1.4`
+
+Clickomat scripts can be devided into sections. Each section can be run individually. The 1st section will be run first, after that cou can decide to jump to a different section if a specific target is found.
+
+Begin a section with a line like this:
+```
+##SECTIONNAME
+```
+SECTIONNAME can be everything consisting of a-z A-Z 0-9. The use of '-' and '_' os also allowed. Convention is capital letters without seperators.
+
+You can jump to sections with the `lookup` command.
+
 
 ## Commands
 
@@ -20,10 +32,9 @@ So you can set switch in c.py by
 ```
 c.switch = False
 ```
-`from v0.1.4`
+`introduced v0.1.4`
 
 If `switch` is False all switch commands in the script are ignored. This is important with the use of the command `lookup`...
-
 
 
 ---
@@ -114,29 +125,53 @@ await 5 -image1/image2/image3 ...
 
 ---
 
-...
+### write
+
+Command types text into the currently selected text-area of any sort.
+
+```
+write "C:\projects\Bug-Test.txt"
+```
+Example writes out a path. 
 
 
 ---
 
-### lookup
+
+### enter
+Presses `ENTER`
+
+---
+
+
+### scroll
+### right
+### left
+### up
+### down
+### stop
+### del
+### del dir
+### Pauses
+### Comments
+
+
+---
+
+### lookup `introduced v0.1.4`
 
 -> chaining function
 
-You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given python script is executed. The initial script is aborded.
+You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The initial script is aborded.
 
 This Command will slow down the execution. Don't use if speed matters ...
 
 In other words: \
-lookup defines if a new python script is called at any step. So you would place this command at the beginning and if a target is found during runtime, the script ends and calls another one.
+lookup defines if a new SECTION is called at any step. So you would place this command at the beginning and if a target is found during runtime, the current running section ends and calls another one.
 ```
-lookup -image c.py
+lookup -image ->SECTION1
 ```
 This example would stop the execution of the current script and starts itself from the beginning.
-Of course any other python file can be given as parameter here.
+The parameter has to be marked with an arrow (->).
 
 
----
-
-
-to be continued...
