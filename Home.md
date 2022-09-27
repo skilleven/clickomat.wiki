@@ -14,6 +14,18 @@ Originally intended for software testing, there are of course numerous other use
 ### switch
 The switch command executes the key combination Alt-Tab (Windows) or Command-Tab (Mac) and thus switches between the terminal and the target application. To do this, the target application must be accessible in the next tab step.
 
+The class is able to receive the parameter `switch=False`
+
+So you can set switch in c.py by 
+```
+c.switch = False
+```
+`from v0.1.4`
+
+If `switch` is False all switch commands in the script are ignored. This is important with the use of the command `lookup`...
+
+
+
 ---
 
 ### click
