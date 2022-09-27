@@ -115,6 +115,15 @@ You can at any time set a target to lookout for the entire (left) runtime. If th
 
 This Command will slow down the execution. Don't use if speed matters ...
 
+In other words: \
+lookup defines if a new python script is called at any step. So you would place this command at the beginning and if a target is found during runtime, the script ends and calls another one.
+```
+lookup -image c.py
+```
+This example would stop the execution of the current script and starts itself from the beginning.
+Of course any other python file can be given as parameter here.
+
+
 ---
 
 
