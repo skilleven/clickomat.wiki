@@ -2,4 +2,4 @@
 
 ## [Todo](https://github.com/skilleven/clickomat/wiki/Todo)
 
-[<img src="https://badge.fury.io/py/clickomat.svg" width="200">](https://badge.fury.io/py/clickomat)
+[![PyPI](https://img.shields.io/badge/PyPI%20package-0.1.3-brightgreen?style=for-the-badge&logo=Pypi&logoColor=white)](https://pypi.org/project/clickomat/)
