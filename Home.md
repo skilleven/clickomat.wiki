@@ -28,7 +28,7 @@ The switch command executes the key combination Alt-Tab (Windows) or Command-Tab
 
 The class is able to receive the parameter `switch=False`
 
-So you can set switch in c.py by 
+So you can set switch in c.py by
 ```
 c.switch = False
 ```
@@ -132,7 +132,7 @@ Command types text into the currently selected text-area of any sort.
 ```
 write "C:\projects\Bug-Test.txt"
 ```
-Example writes out a path. 
+Example writes out a path.
 
 
 ---
@@ -145,16 +145,63 @@ Presses `ENTER`
 
 
 ### scroll
-### right
-### left
-### up
-### down
-### stop
-### del
-### del dir
-### Pauses
-### Comments
+Triggers scroll wheel event. You have to specify how much scroll units to perform.
+Depending on the scrolling settings of the OS you can scroll up/down by giving positive or negative values.
+```
+scroll 20
+scroll -20
+```
 
+---
+
+### right / left / up / down
+Moves the mouse pointer x pixels in the specified direction.
+```
+right 20
+up 20
+```
+Moves the mouse 20 pixels right and 20 up.
+
+---
+
+### stop
+Aborts the script.
+
+---
+
+### del
+You can specify a file to delete.
+```
+write "C:\projects\Bug-Test.txt"
+```
+Deletes the file at the given path.
+
+---
+
+### del dir
+Same as del but for entire directory.
+
+---
+
+### Pauses
+By simply putting a number you can set a pause for x seconds.
+
+```
+2
+5.5
+```
+The scripts pauses for 2 seconds and then 5.5 seconds more. Floats allowed.
+
+---
+
+### Comments
+You can place comments and blank lines wherever you like.
+```
+# This is a norlame comment
+#click
+# click
+```
+Comments can be marked by a # followed by space or the # can be part of the command.
 
 ---
 
@@ -167,7 +214,7 @@ You can at any time set a target to lookout for the entire (left) runtime. If th
 This Command will slow down the execution. Don't use if speed matters ...
 
 In other words: \
-lookup defines if a new SECTION is called at any step. So you would place this command at the beginning and if a target is found during runtime, the current running section ends and calls another one.
+lookup defines if a new SECTION is called at any step. So you would place this command at the beginning and if a target is found during runtime, the current running section ends sand calls another one.
 ```
 lookup -image ->SECTION1
 ```
