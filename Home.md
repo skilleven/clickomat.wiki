@@ -102,4 +102,20 @@ await 5 -image1/image2/image3 ...
 
 ---
 
+...
+
+
+---
+
+### lookup
+
+-> chaining function
+
+You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given python script is executed. The initial script is aborded.
+
+This Command will slow down the execution. Don't use if speed matters ...
+
+---
+
+
 to be continued...
