@@ -207,9 +207,7 @@ Comments can be marked by a # followed by space or the # can be part of the comm
 
 ### lookup `introduced v0.1.4`
 
--> chaining function
-
-You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The initial script is aborded.
+You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The calling section  is aborded.
 
 This Command will slow down the execution. Don't use if speed matters ...
 
@@ -222,3 +220,40 @@ This example would stop the execution of the current script and starts itself fr
 The parameter has to be marked with an arrow (->).
 
 
+---
+
+
+### if `introduced v0.1.4`
+
+If the target is found the given SECTION is executed. The calling section is aborded.
+Multiple targets (images) possible.
+
+```
+if -image ->SECTION1
+```
+This example would stop the execution of the current section and starts itself from the beginning.
+The parameter has to be marked with an arrow (->).
+
+
+---
+
+
+### go `introduced v0.1.4`
+
+-> chaining function
+
+The running section is aborded, new section started.
+
+```
+go ->SECTION1
+```
+This example would stop the execution of the current section and starts itself from the beginning.
+The parameter has to be marked with an arrow (->).
+
+
+---
+
+lines by using hash as first char followed by command (no space)
+| **lookup -image ->SECTION**               |  set a target to lookout for the entire runtime. If found -> end current section, start SECTION (name).
+| **if -_images_ ->SECTION**                |  If (multiple possible) target found -> end current section, start SECTION (name).
+| **go ->SECTION**                          |  end current section, start SECTION (name).
