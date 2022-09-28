@@ -34,7 +34,7 @@ c.switch = False
 ```
 `coming in v0.1.4`
 
-If `switch` is False all switch commands in the script are ignored. This is important with the use of the command `lookup`...
+If `switch` is False all switch commands in the script are ignored.
 
 
 ---
