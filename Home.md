@@ -1,4 +1,4 @@
-# Clickomat Documentation
+# Clickomat Documentation 
 
 Clickomat is a Python-Script for automating click sequences, text entries and more.
 
@@ -8,7 +8,7 @@ single-line commands that are processed in a simple text list.
 Originally intended for software testing, there are of course numerous other use cases. For example, an interesting use case is to replace the Stream Deck's very limited click automation.
 
 ---
-## Sections `coming in v0.1.4`
+## Sections 
 
 Clickomat scripts can be devided into sections. Each section can be run individually. The 1st section will be run first, after that cou can decide to jump to a different section if a specific target is found.
 
@@ -32,7 +32,7 @@ So you can set switch in c.py by
 ```
 c.switch = False
 ```
-`coming in v0.1.4`
+
 
 If `switch` is False all switch commands in the script are ignored.
 
@@ -205,7 +205,7 @@ Comments can be marked by a # followed by space or the # can be part of the comm
 
 ---
 
-### lookup `coming in v0.1.4`
+### lookup 
 
 You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The calling section  is aborded.
 
@@ -223,7 +223,7 @@ The parameter has to be marked with an arrow (->).
 ---
 
 
-### if `coming in v0.1.4`
+### if 
 
 If the target is found the given SECTION is executed. The calling section is aborded.
 Multiple targets (images) possible.
@@ -238,7 +238,7 @@ The parameter has to be marked with an arrow (->).
 ---
 
 
-### go `coming in v0.1.4`
+### go 
 
 -> chaining function
 
@@ -253,7 +253,7 @@ The parameter has to be marked with an arrow (->).
 
 ---
 
-### end `coming in v0.1.4`                              
+### end                               
 You CAN pop a message when script is finished - optional \
 Don't confuse with `stop`! \
 ```
