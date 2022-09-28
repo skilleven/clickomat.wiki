@@ -80,6 +80,18 @@ Exactly the same behavior and parameters as click, only with double click.
 
 ---
 
+### mdown
+
+Left mouse-button down - Stays down until released by `mup`
+
+---
+
+### mup
+
+Left mouse-button up 
+
+---
+
 ### pos
 
 The mouse is centered over the specified screenshot snippet.
@@ -90,7 +102,43 @@ Theoretically, multiple images can be transferred here also - the search behavio
 click -image
 click -image1/image2/image3 ...
 ```
+
 ---
+
+### posX
+
+Move mouses X-coordinate to value in pixel from **left**.
+
+```
+posX 300
+```
+This leaves th Y-coordinate as is but sets X-coordinate to 300px.
+
+
+---
+
+### posY
+
+Move mouses X-coordinate to value in pixel from **top**.
+
+```
+posX 300
+```
+This leaves th X-coordinate as is but sets Y-coordinate to 300px.
+
+
+---
+
+### right / left / up / down
+Moves the mouse pointer x pixels in the specified direction.
+```
+right 20
+up 20
+```
+Moves the mouse 20 pixels right and 20 up.
+
+---
+
 
 ### drag
 
@@ -152,15 +200,6 @@ scroll 20
 scroll -20
 ```
 
----
-
-### right / left / up / down
-Moves the mouse pointer x pixels in the specified direction.
-```
-right 20
-up 20
-```
-Moves the mouse 20 pixels right and 20 up.
 
 ---
 
