@@ -255,7 +255,7 @@ The parameter has to be marked with an arrow `->`.
 
 ### end                               
 You CAN pop a message when script is finished - optional \
-Don't confuse with `stop`! \
+Don't confuse with `stop`!
 ```
 end
 ```
