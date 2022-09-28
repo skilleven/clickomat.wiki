@@ -8,7 +8,7 @@ single-line commands that are processed in a simple text list.
 Originally intended for software testing, there are of course numerous other use cases. For example, an interesting use case is to replace the Stream Deck's very limited click automation.
 
 ---
-## Sections `introduced v0.1.4`
+## Sections `coming in v0.1.4`
 
 Clickomat scripts can be devided into sections. Each section can be run individually. The 1st section will be run first, after that cou can decide to jump to a different section if a specific target is found.
 
@@ -32,7 +32,7 @@ So you can set switch in c.py by
 ```
 c.switch = False
 ```
-`introduced v0.1.4`
+`coming in v0.1.4`
 
 If `switch` is False all switch commands in the script are ignored. This is important with the use of the command `lookup`...
 
@@ -205,7 +205,7 @@ Comments can be marked by a # followed by space or the # can be part of the comm
 
 ---
 
-### lookup `introduced v0.1.4`
+### lookup `coming in v0.1.4`
 
 You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The calling section  is aborded.
 
@@ -223,7 +223,7 @@ The parameter has to be marked with an arrow (->).
 ---
 
 
-### if `introduced v0.1.4`
+### if `coming in v0.1.4`
 
 If the target is found the given SECTION is executed. The calling section is aborded.
 Multiple targets (images) possible.
@@ -238,7 +238,7 @@ The parameter has to be marked with an arrow (->).
 ---
 
 
-### go `introduced v0.1.4`
+### go `coming in v0.1.4`
 
 -> chaining function
 
