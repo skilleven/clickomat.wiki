@@ -253,3 +253,11 @@ The parameter has to be marked with an arrow (->).
 
 ---
 
+### end `coming in v0.1.4`                              
+You CAN pop a message when script is finished - optional \
+Don't confuse with `stop`! \
+```
+end
+```
+Does NOT stop the script. It just pops up a message!
+
