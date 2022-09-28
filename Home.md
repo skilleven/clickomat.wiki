@@ -253,7 +253,3 @@ The parameter has to be marked with an arrow (->).
 
 ---
 
-lines by using hash as first char followed by command (no space)
-| **lookup -image ->SECTION**               |  set a target to lookout for the entire runtime. If found -> end current section, start SECTION (name).
-| **if -_images_ ->SECTION**                |  If (multiple possible) target found -> end current section, start SECTION (name).
-| **go ->SECTION**                          |  end current section, start SECTION (name).
