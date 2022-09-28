@@ -16,7 +16,7 @@ Begin a section with a line like this:
 ```
 ##SECTIONNAME
 ```
-SECTIONNAME can be everything consisting of a-z A-Z 0-9. The use of '-' and '_' os also allowed. Convention is capital letters without seperators.
+SECTIONNAME can be everything consisting of `a-z` `A-Z` `0-9`. The use of `-` and `_` os also allowed. Convention is capital letters without seperators.
 
 You can jump to sections with the `lookup` command.
 
@@ -24,7 +24,7 @@ You can jump to sections with the `lookup` command.
 ## Commands
 
 ### switch
-The switch command executes the key combination Alt-Tab (Windows) or Command-Tab (Mac) and thus switches between the terminal and the target application. To do this, the target application must be accessible in the next tab step.
+The switch command executes the key combination `Alt`-`Tab` (Windows) or `Command`-`Tab` (Mac) and thus switches between the terminal and the target application. To do this, the target application must be accessible in the next tab step.
 
 The class is able to receive the parameter `switch=False`
 
@@ -46,7 +46,7 @@ Performs a click where the mouse cursor is currently located.
 click
 ```
 
-Additional parameters can be passed here. The exclamation mark (!) stands for a forced click. This means that the script will be aborted if the click target could not be found.
+Additional parameters can be passed here. The exclamation mark `!` stands for a forced click. This means that the script will be aborted if the click target could not be found.
 
 The forced click only makes sense if at least one image (screenshot snippet) is passed as a parameter.
 
@@ -59,7 +59,7 @@ In this case, the target image is image.png
 
 Several destinations can be transferred, the one that Clickomat finds first on the screen is then clicked. This actually only makes sense if you can assume that either one or the other target is on the screen.
 
-The targets are separated by slashes (/). Always without spaces. Spaces are also always an important part of the syntax.
+The targets are separated by slashes `/`. Always without spaces. Spaces are also always an important part of the syntax.
 
 ```
 click -image1/image2/image3 ...
@@ -184,7 +184,7 @@ Same as del but for entire directory.
 ---
 
 ### Pauses
-By simply putting a number you can set a pause for x seconds.
+By simply putting a number you can set a pause for `x` seconds.
 
 ```
 2
@@ -217,7 +217,7 @@ lookup defines if a new SECTION is called at any step. So you would place this c
 lookup -image ->SECTION1
 ```
 This example would stop the execution of the current script and starts itself from the beginning.
-The parameter has to be marked with an arrow (->).
+The parameter has to be marked with an arrow `->`.
 
 
 ---
@@ -232,7 +232,7 @@ Multiple targets (images) possible.
 if -image ->SECTION1
 ```
 This example would stop the execution of the current section and starts itself from the beginning.
-The parameter has to be marked with an arrow (->).
+The parameter has to be marked with an arrow `->`.
 
 
 ---
@@ -248,7 +248,7 @@ The running section is aborded, new section started.
 go ->SECTION1
 ```
 This example would stop the execution of the current section and starts itself from the beginning.
-The parameter has to be marked with an arrow (->).
+The parameter has to be marked with an arrow `->`.
 
 
 ---
