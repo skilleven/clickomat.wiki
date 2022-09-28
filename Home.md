@@ -217,7 +217,7 @@ lookup defines if a new SECTION is called at any step. So you would place this c
 lookup -image ->SECTION1
 ```
 This example would stop the execution of the current script and starts itself from the beginning.
-The parameter has to be marked with an arrow `->`.
+The parameter has to be marked with an arrow `->` .
 
 
 ---
@@ -232,7 +232,7 @@ Multiple targets (images) possible.
 if -image ->SECTION1
 ```
 This example would stop the execution of the current section and starts itself from the beginning.
-The parameter has to be marked with an arrow `->`.
+The parameter has to be marked with an arrow `->` .
 
 
 ---
@@ -248,14 +248,14 @@ The running section is aborded, new section started.
 go ->SECTION1
 ```
 This example would stop the execution of the current section and starts itself from the beginning.
-The parameter has to be marked with an arrow `->`.
+The parameter has to be marked with an arrow `->` .
 
 
 ---
 
 ### end                               
 You CAN pop a message when script is finished - optional \
-Don't confuse with `stop`!
+Don't confuse with `stop` !
 ```
 end
 ```
