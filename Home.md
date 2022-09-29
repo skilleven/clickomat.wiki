@@ -54,6 +54,8 @@ Performs a click where the mouse cursor is currently located.
 
 ```
 click
+
+c
 ```
 
 Additional parameters can be passed here. The exclamation mark `!` stands for a forced click. This means that the script will be aborted if the click target could not be found.
@@ -64,6 +66,8 @@ The target parameter is passed with a hyphen followed by the image name without 
 
 ```
 click -image
+
+c -image
 ```
 In this case, the target image is image.png
 
@@ -73,12 +77,16 @@ The targets are separated by slashes `/`. Always without spaces. Spaces are also
 
 ```
 click -image1/image2/image3 ...
+
+c -image1/image2/image3 ...
 ```
 
 The targets are not clicked one after the other, but only one per command line.
 
 ```
 click ! -image1/image2/image3 ...
+
+c ! -image1/image2/image3 ...
 ```
 This line means that at least one of the targets has to be clicked or the clicklist will be terminated.
 
@@ -127,6 +135,8 @@ Move mouses X-coordinate to value in pixel from **left**.
 
 ```
 posX 300
+
+X 300
 ```
 This leaves th Y-coordinate as is but sets X-coordinate to 300px.
 
@@ -139,7 +149,9 @@ shorthand: `y` or `Y`
 Move mouses X-coordinate to value in pixel from **top**.
 
 ```
-posX 300
+posY 300
+
+Y 300
 ```
 This leaves th X-coordinate as is but sets Y-coordinate to 300px.
 
@@ -153,6 +165,9 @@ Moves the mouse pointer x pixels in the specified direction.
 ```
 right 20
 up 20
+
+r 20
+u 20
 ```
 Moves the mouse 20 pixels right and 20 up.
 
@@ -183,6 +198,9 @@ Script execution is paused until one of the specified targets is found. Default 
 ```
 await -image
 await -image1/image2/image3 ...
+
+a -image
+a -image1/image2/image3 ...
 ```
 The timeout can be changed by parameter (5 seconds):
 
@@ -200,6 +218,8 @@ Types text into the currently selected text-area of any sort.
 
 ```
 write "C:\projects\Bug-Test.txt"
+
+w "C:\projects\Bug-Test.txt"
 ```
 Example writes out a path.
 
@@ -223,6 +243,9 @@ Depending on the scrolling settings of the OS you can scroll up/down by giving p
 ```
 scroll 20
 scroll -20
+
+sc 20
+sc -20
 ```
 
 
@@ -238,7 +261,9 @@ shorthand: `d`
 
 You can specify a file to delete.
 ```
-write "C:\projects\Bug-Test.txt"
+del "C:\projects\Bug-Test.txt"
+
+d "C:\projects\Bug-Test.txt"
 ```
 Deletes the file at the given path.
 
@@ -284,6 +309,8 @@ In other words: \
 lookup defines if a new SECTION is called at any step. So you would place this command at the beginning and if a target is found during runtime, the current running section ends sand calls another one.
 ```
 lookup -image ->SECTION1
+
+l -image ->SECTION1
 ```
 This example would stop the execution of the current script and starts itself from the beginning.
 The parameter has to be marked with an arrow `->` .
