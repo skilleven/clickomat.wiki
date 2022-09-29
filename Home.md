@@ -78,19 +78,22 @@ This line means that at least one of the targets has to be clicked or the clickl
 
 ---
 
-### doubleclick (shorthand: `dc`)
+### doubleclick 
+(shorthand: `dc`)
 
 Exactly the same behavior and parameters as click, only with double click.
 
 ---
 
-### mdown (shorthand: `md`)
+### mdown 
+(shorthand: `md`)
 
 Left mouse-button down - Stays down until released by `mup`
 
 ---
 
-### mup (shorthand: `mu`)
+### mup 
+(shorthand: `mu`)
 
 Left mouse-button up
 
@@ -109,7 +112,8 @@ click -image1/image2/image3 ...
 
 ---
 
-### posX  (shorthand: `x` or `X`)
+### posX 
+(shorthand: `x` or `X`)
 
 Move mouses X-coordinate to value in pixel from **left**.
 
@@ -121,7 +125,8 @@ This leaves th Y-coordinate as is but sets X-coordinate to 300px.
 
 ---
 
-### posY (shorthand: `y` or `y`)
+### posY 
+(shorthand: `y` or `Y`)
 
 Move mouses X-coordinate to value in pixel from **top**.
 
@@ -133,7 +138,8 @@ This leaves th X-coordinate as is but sets Y-coordinate to 300px.
 
 ---
 
-### right / left / up / down (shorthand: `r` / `l` / `u` / `d` )
+### right / left / up / down 
+(shorthand: `r` / `l` / `u` / `d` )
 Moves the mouse pointer x pixels in the specified direction.
 ```
 right 20
@@ -160,7 +166,8 @@ drag up -image
 
 ---
 
-### await (shorthand: `a`)
+### await 
+(shorthand: `a`)
 
 Script execution is paused until one of the specified targets is found. Default search timeout is 10 seconds. If the target is not found within the timeout, the script aborts. The timeout can be changed by parameter.
 
@@ -190,13 +197,15 @@ Example writes out a path.
 ---
 
 
-### enter (shorthand: `.`)
+### enter 
+(shorthand: `.`)
 Presses `ENTER`
 
 ---
 
 
-### scroll (shorthand: `sc`)
+### scroll 
+(shorthand: `sc`)
 Triggers scroll wheel event. You have to specify how much scroll units to perform.
 Depending on the scrolling settings of the OS you can scroll up/down by giving positive or negative values.
 ```
