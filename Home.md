@@ -25,7 +25,7 @@ Begin a section with a line like this:
 ```
 SECTIONNAME can be everything consisting of `a-z` `A-Z` `0-9`. The use of `-` and `_` os also allowed. Convention is capital letters without seperators.
 
-You can jump to sections with the `lookup` command.
+You can jump to sections with `lookup`, `if` or `go`.
 
 ---
 
