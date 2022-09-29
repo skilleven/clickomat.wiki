@@ -101,6 +101,15 @@ Exactly the same behavior and parameters as click, only with double click.
 
 ---
 
+### screenshot 
+shorthand: `shot`
+
+Makes a screenshot (timestamped file) and saves into `screenshots` directory.
+You will be able to specify the name and location for the screenshots in a later version.
+
+
+---
+
 ### mdown 
 shorthand: `md`
 
