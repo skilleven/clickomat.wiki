@@ -31,7 +31,8 @@ You can jump to sections with the `lookup` command.
 
 ## Commands
 
-### switch (shorthand: `>`)
+### switch 
+(shorthand: `>`)
 The switch command executes the key combination `Alt`-`Tab` (Windows) or `Command`-`Tab` (Mac) and thus switches between the terminal and the target application. To do this, the target application must be accessible in the next tab step.
 
 
@@ -43,9 +44,10 @@ The switch command executes the key combination `Alt`-`Tab` (Windows) or `Comman
 > If `switch` is False all switch commands in the script are ignored.
 
 
-<hr style="border-top:1px solid rgba(255, 255, 255, 0.3); height:0">
+---
 
-### click (shorthand: `c`)
+### click 
+(shorthand: `c`)
 Performs a click where the mouse cursor is currently located.
 
 ```
