@@ -8,8 +8,8 @@ single-line commands that are processed in a simple text list.
 Originally intended for software testing, there are of course numerous other use cases. For example, an interesting use case is to replace the Stream Deck's very limited click automation.
 
 ## Terminology
-Clicklist: the txt-file which holds your command-list
-Target: screenshot-snippet image (.png) which defines the screen area to click on or to wait for
+* **Clicklist:** the txt-file which holds your command-list
+* **Target:** screenshot-snippet image (.png) which defines the screen area to click on or to wait for
 
 ---
 ## Sections
@@ -209,7 +209,7 @@ Presses `ENTER`
 ### scroll 
 (shorthand: `sc`)
 
-Triggers scroll wheel event. You have to specify how much scroll units to perform.
+Triggers scroll wheel event. You have to specify how much scroll units to perform. \
 Depending on the scrolling settings of the OS you can scroll up/down by giving positive or negative values.
 ```
 scroll 20
