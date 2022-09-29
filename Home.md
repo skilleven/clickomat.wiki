@@ -315,7 +315,7 @@ Comments can be marked by a # followed by space or the # can be part of the comm
 ---
 
 ### lookup
-shorthand: `l`
+shorthand: `lu`
 
 You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The calling section is aborded.
 
