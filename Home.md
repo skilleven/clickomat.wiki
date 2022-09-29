@@ -1,4 +1,4 @@
-# Clickomat Documentation 
+# Clickomat Documentation
 
 Clickomat is a Python-Script for automating click sequences, text entries and more.
 
@@ -7,10 +7,14 @@ single-line commands that are processed in a simple text list.
 
 Originally intended for software testing, there are of course numerous other use cases. For example, an interesting use case is to replace the Stream Deck's very limited click automation.
 
----
-## Sections 
+## Terminology
+Clicklist: the txt-file which holds your command-list
+Target: screenshot-snippet image (.png) which defines the screen area to click on or to wait for
 
-Clickomat scripts can be devided into sections. Each section can be run individually. The 1st section will be run first, after that cou can decide to jump to a different section if a specific target is found.
+---
+## Sections
+
+Clicklists can be devided into sections. Each section can be run individually. The 1st section will be run first, after that cou can decide to jump to a different section if a specific target is found.
 
 Begin a section with a line like this:
 ```
@@ -23,23 +27,21 @@ You can jump to sections with the `lookup` command.
 
 ## Commands
 
-### switch
+### switch (shorthand: `>`)
 The switch command executes the key combination `Alt`-`Tab` (Windows) or `Command`-`Tab` (Mac) and thus switches between the terminal and the target application. To do this, the target application must be accessible in the next tab step.
 
-The class is able to receive the parameter `switch=False`
 
-So you can set switch in c.py by
-```
-c.switch = False
-```
-
-
-If `switch` is False all switch commands in the script are ignored.
+> The class is able to receive the parameter `switch=False`
+> So you can set switch in c.py by
+> ```
+> c.switch = False
+> ```
+> If `switch` is False all switch commands in the script are ignored.
 
 
 ---
 
-### click
+### click (shorthand: `c`)
 Performs a click where the mouse cursor is currently located.
 
 ```
@@ -48,9 +50,9 @@ click
 
 Additional parameters can be passed here. The exclamation mark `!` stands for a forced click. This means that the script will be aborted if the click target could not be found.
 
-The forced click only makes sense if at least one image (screenshot snippet) is passed as a parameter.
+The forced click only makes sense if at least one target is passed as a parameter.
 
-The image parameter is passed with a hyphen followed by the image name without spaces. Images have to be in png format.
+The target parameter is passed with a hyphen followed by the image name without spaces. Images have to be in png format.
 
 ```
 click -image
@@ -65,36 +67,38 @@ The targets are separated by slashes `/`. Always without spaces. Spaces are also
 click -image1/image2/image3 ...
 ```
 
-The images are not clicked one after the other, but only one per command line.
+The targets are not clicked one after the other, but only one per command line.
 
 ```
 click ! -image1/image2/image3 ...
 ```
-This line means that at least one of the images has to be clicked or the script will be terminated.
+This line means that at least one of the targets has to be clicked or the clicklist will be terminated.
+
+
 
 ---
 
-### doubleclick
+### doubleclick (shorthand: `dc`)
 
 Exactly the same behavior and parameters as click, only with double click.
 
 ---
 
-### mdown
+### mdown (shorthand: `md`)
 
 Left mouse-button down - Stays down until released by `mup`
 
 ---
 
-### mup
+### mup (shorthand: `mu`)
 
-Left mouse-button up 
+Left mouse-button up
 
 ---
 
 ### pos
 
-The mouse is centered over the specified screenshot snippet.
+The mouse is centered over the specified target.
 
 Theoretically, multiple images can be transferred here also - the search behavior is always the same: the first one found is used.
 
@@ -105,7 +109,7 @@ click -image1/image2/image3 ...
 
 ---
 
-### posX
+### posX  (shorthand: `x` or `X`)
 
 Move mouses X-coordinate to value in pixel from **left**.
 
@@ -117,7 +121,7 @@ This leaves th Y-coordinate as is but sets X-coordinate to 300px.
 
 ---
 
-### posY
+### posY (shorthand: `y` or `y`)
 
 Move mouses X-coordinate to value in pixel from **top**.
 
@@ -129,7 +133,7 @@ This leaves th X-coordinate as is but sets Y-coordinate to 300px.
 
 ---
 
-### right / left / up / down
+### right / left / up / down (shorthand: `r` / `l` / `u` / `d` )
 Moves the mouse pointer x pixels in the specified direction.
 ```
 right 20
@@ -142,7 +146,7 @@ Moves the mouse 20 pixels right and 20 up.
 
 ### drag
 
-A click-drag is performed on the given image target, from top left to bottom right.
+A click-drag is performed on the given target, from top left to bottom right.
 
 ```
 drag -image
@@ -156,7 +160,7 @@ drag up -image
 
 ---
 
-### await
+### await (shorthand: `a`)
 
 Script execution is paused until one of the specified targets is found. Default search timeout is 10 seconds. If the target is not found within the timeout, the script aborts. The timeout can be changed by parameter.
 
@@ -175,7 +179,7 @@ await 5 -image1/image2/image3 ...
 
 ### write
 
-Command types text into the currently selected text-area of any sort.
+Types text into the currently selected text-area of any sort.
 
 ```
 write "C:\projects\Bug-Test.txt"
@@ -186,13 +190,13 @@ Example writes out a path.
 ---
 
 
-### enter
+### enter (shorthand: `.`)
 Presses `ENTER`
 
 ---
 
 
-### scroll
+### scroll (shorthand: `sc`)
 Triggers scroll wheel event. You have to specify how much scroll units to perform.
 Depending on the scrolling settings of the OS you can scroll up/down by giving positive or negative values.
 ```
@@ -244,9 +248,9 @@ Comments can be marked by a # followed by space or the # can be part of the comm
 
 ---
 
-### lookup 
+### lookup
 
-You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The calling section  is aborded.
+You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The calling section is aborded.
 
 This Command will slow down the execution. Don't use if speed matters ...
 
@@ -262,10 +266,10 @@ The parameter has to be marked with an arrow `->` .
 ---
 
 
-### if 
+### if
 
 If the target is found the given SECTION is executed. The calling section is aborded.
-Multiple targets (images) possible.
+Multiple targets possible.
 
 ```
 if -image ->SECTION1
@@ -277,7 +281,7 @@ The parameter has to be marked with an arrow `->` .
 ---
 
 
-### go 
+### go
 
 -> chaining function
 
@@ -292,7 +296,7 @@ The parameter has to be marked with an arrow `->` .
 
 ---
 
-### end                               
+### end
 You CAN pop a message when script is finished - optional \
 Don't confuse with `stop` !
 ```
