@@ -101,6 +101,13 @@ Exactly the same behavior and parameters as click, only with double click.
 
 ---
 
+### shiftclick 
+shorthand: `sc`
+
+Exactly the same behavior and parameters as click, only with `SHIFT` held.
+
+---
+
 ### screenshot 
 shorthand: `shot`
 
