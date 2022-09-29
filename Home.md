@@ -33,6 +33,7 @@ You can jump to sections with the `lookup` command.
 
 ### switch 
 (shorthand: `>`)
+
 The switch command executes the key combination `Alt`-`Tab` (Windows) or `Command`-`Tab` (Mac) and thus switches between the terminal and the target application. To do this, the target application must be accessible in the next tab step.
 
 
@@ -48,6 +49,7 @@ The switch command executes the key combination `Alt`-`Tab` (Windows) or `Comman
 
 ### click 
 (shorthand: `c`)
+
 Performs a click where the mouse cursor is currently located.
 
 ```
@@ -146,6 +148,7 @@ This leaves th X-coordinate as is but sets Y-coordinate to 300px.
 
 ### right / left / up / down 
 (shorthand: `r` / `l` / `u` / `d` )
+
 Moves the mouse pointer x pixels in the specified direction.
 ```
 right 20
@@ -320,6 +323,7 @@ The parameter has to be marked with an arrow `->` .
 ---
 
 ### end
+
 You CAN pop a message when script is finished - optional \
 Don't confuse with `stop` !
 ```
