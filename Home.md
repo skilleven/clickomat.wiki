@@ -185,6 +185,7 @@ await 5 -image1/image2/image3 ...
 ---
 
 ### write
+(shorthand: `w`)
 
 Types text into the currently selected text-area of any sort.
 
@@ -199,6 +200,7 @@ Example writes out a path.
 
 ### enter 
 (shorthand: `.`)
+
 Presses `ENTER`
 
 ---
@@ -206,6 +208,7 @@ Presses `ENTER`
 
 ### scroll 
 (shorthand: `sc`)
+
 Triggers scroll wheel event. You have to specify how much scroll units to perform.
 Depending on the scrolling settings of the OS you can scroll up/down by giving positive or negative values.
 ```
@@ -222,6 +225,8 @@ Aborts the script.
 ---
 
 ### del
+(shorthand: `d`)
+
 You can specify a file to delete.
 ```
 write "C:\projects\Bug-Test.txt"
@@ -231,6 +236,8 @@ Deletes the file at the given path.
 ---
 
 ### del dir
+(shorthand: `dd`)
+
 Same as del but for entire directory.
 
 ---
@@ -258,6 +265,7 @@ Comments can be marked by a # followed by space or the # can be part of the comm
 ---
 
 ### lookup
+(shorthand: `l`)
 
 You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The calling section is aborded.
 
