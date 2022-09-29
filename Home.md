@@ -7,11 +7,14 @@ single-line commands that are processed in a simple text list.
 
 Originally intended for software testing, there are of course numerous other use cases. For example, an interesting use case is to replace the Stream Deck's very limited click automation.
 
+---
+
 ## Terminology
 * **Clicklist:** the txt-file which holds your command-list
 * **Target:** screenshot-snippet image (.png) which defines the screen area to click on or to wait for
 
 ---
+
 ## Sections
 
 Clicklists can be devided into sections. Each section can be run individually. The 1st section will be run first, after that cou can decide to jump to a different section if a specific target is found.
@@ -24,6 +27,7 @@ SECTIONNAME can be everything consisting of `a-z` `A-Z` `0-9`. The use of `-` an
 
 You can jump to sections with the `lookup` command.
 
+---
 
 ## Commands
 
@@ -39,7 +43,7 @@ The switch command executes the key combination `Alt`-`Tab` (Windows) or `Comman
 > If `switch` is False all switch commands in the script are ignored.
 
 
----
+<hr style="border-top:1px solid rgba(255, 255, 255, 0.3); height:0">
 
 ### click (shorthand: `c`)
 Performs a click where the mouse cursor is currently located.
