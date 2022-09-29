@@ -32,7 +32,7 @@ You can jump to sections with the `lookup` command.
 ## Commands
 
 ### switch 
-(shorthand: `>`)
+shorthand: `>`
 
 The switch command executes the key combination `Alt`-`Tab` (Windows) or `Command`-`Tab` (Mac) and thus switches between the terminal and the target application. To do this, the target application must be accessible in the next tab step.
 
@@ -48,7 +48,7 @@ The switch command executes the key combination `Alt`-`Tab` (Windows) or `Comman
 ---
 
 ### click 
-(shorthand: `c`)
+shorthand: `c`
 
 Performs a click where the mouse cursor is currently located.
 
@@ -87,21 +87,21 @@ This line means that at least one of the targets has to be clicked or the clickl
 ---
 
 ### doubleclick 
-(shorthand: `dc`)
+shorthand: `dc`
 
 Exactly the same behavior and parameters as click, only with double click.
 
 ---
 
 ### mdown 
-(shorthand: `md`)
+shorthand: `md`
 
 Left mouse-button down - Stays down until released by `mup`
 
 ---
 
 ### mup 
-(shorthand: `mu`)
+shorthand: `mu`
 
 Left mouse-button up
 
@@ -121,7 +121,7 @@ click -image1/image2/image3 ...
 ---
 
 ### posX 
-(shorthand: `x` or `X`)
+shorthand: `x` or `X`
 
 Move mouses X-coordinate to value in pixel from **left**.
 
@@ -134,7 +134,7 @@ This leaves th Y-coordinate as is but sets X-coordinate to 300px.
 ---
 
 ### posY 
-(shorthand: `y` or `Y`)
+shorthand: `y` or `Y`
 
 Move mouses X-coordinate to value in pixel from **top**.
 
@@ -147,7 +147,7 @@ This leaves th X-coordinate as is but sets Y-coordinate to 300px.
 ---
 
 ### right / left / up / down 
-(shorthand: `r` / `l` / `u` / `d` )
+shorthand: `r` / `l` / `u` / `d` )
 
 Moves the mouse pointer x pixels in the specified direction.
 ```
@@ -176,7 +176,7 @@ drag up -image
 ---
 
 ### await 
-(shorthand: `a`)
+shorthand: `a`
 
 Script execution is paused until one of the specified targets is found. Default search timeout is 10 seconds. If the target is not found within the timeout, the script aborts. The timeout can be changed by parameter.
 
@@ -194,7 +194,7 @@ await 5 -image1/image2/image3 ...
 ---
 
 ### write
-(shorthand: `w`)
+shorthand: `w`
 
 Types text into the currently selected text-area of any sort.
 
@@ -208,7 +208,7 @@ Example writes out a path.
 
 
 ### enter 
-(shorthand: `.`)
+shorthand: `.`
 
 Presses `ENTER`
 
@@ -216,7 +216,7 @@ Presses `ENTER`
 
 
 ### scroll 
-(shorthand: `sc`)
+shorthand: `sc`
 
 Triggers scroll wheel event. You have to specify how much scroll units to perform. \
 Depending on the scrolling settings of the OS you can scroll up/down by giving positive or negative values.
@@ -234,7 +234,7 @@ Aborts the script.
 ---
 
 ### del
-(shorthand: `d`)
+shorthand: `d`
 
 You can specify a file to delete.
 ```
@@ -245,7 +245,7 @@ Deletes the file at the given path.
 ---
 
 ### del dir
-(shorthand: `dd`)
+shorthand: `dd`
 
 Same as del but for entire directory.
 
@@ -274,7 +274,7 @@ Comments can be marked by a # followed by space or the # can be part of the comm
 ---
 
 ### lookup
-(shorthand: `l`)
+shorthand: `l`
 
 You can at any time set a target to lookout for the entire (left) runtime. If the target is found the given SECTION is executed. The calling section is aborded.
 
