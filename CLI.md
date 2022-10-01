@@ -1,4 +1,4 @@
-# CLI - Command Line Interface
+# Command Line Interface
 
 ## Clickomat can fully be used as CLI
 
