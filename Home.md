@@ -4,7 +4,7 @@ Clickomat is a Python-Script for automating click sequences, text entries and mo
 
 The purpose of Clickomat is to map the sometimes relatively long python commands from pyautogui by Al Sweigart with short, single-line commands that are processed in a simple text list.
 
-Originally intended for software (GUI) testing, there are of course numerous other use cases. For example, replaceing Stream Deck's very limited click automation.
+Originally intended for software (GUI) testing, there are of course numerous other use cases. For example, replacing Stream Deck's very limited click automation.
 
 ---
 
@@ -16,13 +16,13 @@ Originally intended for software (GUI) testing, there are of course numerous oth
 
 ## Sections
 
-Clicklists can be devided into sections. Each section can be run individually. The 1st section will be run first, after that you can jump between different sections. Jumps can be linked to conditions (if a specific target is found) or can be executed directly.
+Clicklists can be divided into sections. Each section can be run individually. The 1st section will be run first, after that you can jump between different sections. Jumps can be linked to conditions (if a specific target is found) or can be executed directly.
 
 Begin a section with a line like this:
 ```
 ##SECTIONNAME
 ```
-SECTIONNAME can be everything consisting of `a-z` `A-Z` `0-9`. The use of `-` and `_` os also allowed. Convention is capital letters without seperators.
+SECTIONNAME can be everything consisting of `a-z` `A-Z` `0-9`. The use of `-` and `_` is also allowed. Convention is capital letters without separators.
 
 You can jump to sections with `lookup`, `if` or `go`.
 
@@ -152,7 +152,7 @@ posX 300
 
 X 300
 ```
-This leaves th Y-coordinate as is but sets X-coordinate to 300px.
+This leaves the Y-coordinate as is but sets X-coordinate to 300px.
 
 
 ---
@@ -167,7 +167,7 @@ posY 300
 
 Y 300
 ```
-This leaves th X-coordinate as is but sets Y-coordinate to 300px.
+This leaves the X-coordinate as is but sets Y-coordinate to 300px.
 
 
 ---
@@ -313,7 +313,7 @@ The scripts pauses for 2 seconds and then 5.5 seconds more. Floats allowed.
 ### Comments
 You can place comments and blank lines wherever you like.
 ```
-# This is a norlame comment
+# This is a normal comment
 #click
 # click
 ```
@@ -324,9 +324,7 @@ Comments can be marked by a # followed by space or the # can be part of the comm
 ### lookup
 shorthand: `lu`
 
-You can at any time set a target (multiple with v0.3.3) to lookout for the entire (left) runtime of a section. If the target is found, the given SECTION is executed. The calling section is aborded.
-
-This Command will slow down the execution. Don't use if speed matters ...
+You can at any time set a target (multiple with v0.3.3) to lookout for the entire (left) runtime of a section. If the target is found, the given SECTION is executed. The calling section is aborted.
 
 ```
 lookup -image ->SECTION2
@@ -336,15 +334,15 @@ lu -image ->SECTION2
 This example would stop the execution of SECTION1 and start SECTION2 if `image.png` is found during the rest of SECTION1.
 The parameter has to be marked with an arrow `->` .
 
-Similar funktions are planned vor 0.3.3:
+Similar functions are planned for 0.3.3:
 **blacklist:** Define target(s) which abort complete script immediately if found.
-**whitelist:** Define target(s) which HAVE TO BE visible on screen. If not, script is also aborded immediately.
+**whitelist:** Define target(s) which HAVE TO BE visible on screen. If not, script is also aborted immediately.
 ---
 
 
 ### if
 
-If the target is found, the given SECTION is executed. The calling section is aborded if `image.png` is found directly.
+If the target is found, the given SECTION is executed. The calling section is aborted if `image.png` is found directly.
 The parameter has to be marked with an arrow `->` .
 
 Multiple targets possible.
@@ -363,7 +361,7 @@ The parameter has to be marked with an arrow `->` .
 
 -> chaining function
 
-The running section is aborded, new section started.
+The running section is aborted, new section started.
 
 ```
 go ->SECTION1
