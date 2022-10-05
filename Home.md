@@ -201,6 +201,12 @@ the command can be modified to drag from bottom left to top right. Only one targ
 ```
 drag up -image
 ```
+Drag is also able to take a duration time. So if the drag should take 2.5 seconds for example you would write (v1.0 or higher):
+
+```
+drag 0.5 -image
+drag up 0.5 -image
+```
 
 ---
 
