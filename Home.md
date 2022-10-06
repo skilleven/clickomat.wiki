@@ -154,6 +154,15 @@ X 300
 ```
 This leaves the Y-coordinate as is but sets X-coordinate to 300px.
 
+> Clickomat has a tool for finding the right coordinates.
+> Run it in "Position Detection" mode by typing:
+> ```
+> clickomat -pos
+> ```
+> The current mouse coordinates will be shown in the terminal.
+> Any keypress ends the detector and copys the clickscript commands
+> into the clipboard. (v1.0.0 or higher)
+
 
 ---
 
