@@ -33,7 +33,7 @@ $ clickomat -p [path/to/your/clicklist] -c clicklist.txt -i myImagefolderName
 
   -images, -i, --images             set image directory of case, default: `images`
 
-  -confidence, -co, --confidence    set the accuracy of target detection - 
+  -confidence, -co, --confidence    set the accuracy of target detection -
                                     only values from 0.0 to 1.0 allowed, default: 0.95
 
   -autoswitch, -a, --autoswitch     if set Clickomat will switch back to terminal
@@ -46,6 +46,9 @@ $ clickomat -p [path/to/your/clicklist] -c clicklist.txt -i myImagefolderName
 
   -noswitch, -n, --noswitch         if set Clickomat will not execute switch commands
                                     unless they are marked with `!`
+
+  -pos, --pos                       shows current mouse coordinates and copies
+                                    to clipboard (in clickscript format) on keypress
 
   -help, -h, --help                 Show help
 ```
