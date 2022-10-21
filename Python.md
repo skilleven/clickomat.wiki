@@ -21,7 +21,7 @@ You can change some default parameters:
 
 
 ```
-c.confidence           = 0.95
+c.confidence           = 0.90
 c.autoswitch           = False
 c.autoswitch_pause     = 1
 c.logging              = True
@@ -33,7 +33,7 @@ c.switch               = True
 * `autoswitch` - if True a TAB-switch is performed after script execution
 * `autoswitch_pause` - pause before autoswitch in seconds
 * `logging` - if True a detailed log of the activities is printed while execution
-* `step_pause` - minimum pause between every step in seconds 
+* `step_pause` - minimum pause between every step in seconds
 * `switch_pause` - pause after a normal switch command in seconds
 * `switch` - if False no switches are performed at all
 

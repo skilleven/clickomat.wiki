@@ -6,4 +6,4 @@
 
 ### [Todo](https://github.com/skilleven/clickomat/wiki/Todo)
 
-[![PyPI](https://img.shields.io/badge/PyPI%20package-1.0.6-brightgreen?style=for-the-badge&logo=Pypi&logoColor=white)](https://pypi.org/project/clickomat/)
+[![PyPI](https://img.shields.io/badge/PyPI%20package-1.0.7-brightgreen?style=for-the-badge&logo=Pypi&logoColor=white)](https://pypi.org/project/clickomat/)

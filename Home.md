@@ -95,7 +95,14 @@ This line means that at least one of the targets has to be clicked or the clickl
 ### doubleclick
 shorthand: `dc`
 
-Exactly the same behavior and parameters as click, only with double click.
+Exactly the same behavior and parameters as click, only with double-click.
+
+---
+
+### rightclick
+shorthand: `rc`
+
+Exactly the same behavior and parameters as click, only with right-click.
 
 ---
 
